@@ -1,0 +1,21 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 40px;
+}
+
+#bookSection {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.book-card {
+    font-family: 'Times New Roman', Times, serif;
+    outline: 4px solid black;
+    padding: 8px 40px;
+    width: 300px;
+}
